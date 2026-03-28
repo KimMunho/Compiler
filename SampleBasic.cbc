@@ -1,0 +1,10 @@
+main() 
+{
+	A = 10;
+	B = 6;
+	ADD = A + B;
+	SUB = A - B;
+	MULT = A * B;
+	DIV = A / B;
+	MOD = A % B;
+}
